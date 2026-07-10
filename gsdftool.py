@@ -244,6 +244,7 @@ class GSDFArchive:
         "d0e0686f1c53a7edf5a81252b6506690c3c5e3db7ce3348ae0369e5075d7992d": "orange CA_FT_PKI_FW",
         "b33a7d3899ed483bc04d8364867839a6b527ad551e5757082e6ced72d4353bfa": "orange CA_FT_PKI_WebGUI",
         "23267429955a2d2a063d34c1d92a7e81d712c34e0a67d25413001e1a4274257f": "SAGEMCOM GTW Devices Sign Firmwar CA"
+        "709acdd4016cc5d5d4b77e3c13fc080cbc2d4de5c96ceb213243a87ebf9c03b4": "SAGEMCOM sign uboot bt"
     }
 
     # From libgsdf.so.1.0.0
